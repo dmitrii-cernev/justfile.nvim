@@ -23,9 +23,10 @@ Automatically detects your `Justfile`, lists recipes (including global ones) wit
 
 ```lua
 {
-  "dmitriicernev/justfile.nvim",
+  "dmitrii-cernev/justfile.nvim",
   keys = {
     { "<leader>jj", desc = "Just: select recipe" },
+    { "<leader>jo", desc = "Just: reopen output" },
     { "<leader>jr", desc = "Just: re-run last recipe" },
   },
   opts = {},
@@ -36,7 +37,7 @@ Automatically detects your `Justfile`, lists recipes (including global ones) wit
 
 ```lua
 {
-  "dmitriicernev/justfile.nvim",
+  "dmitrii-cernev/justfile.nvim",
   config = function()
     require("justfile").setup({
       output = "float",
@@ -52,6 +53,7 @@ Automatically detects your `Justfile`, lists recipes (including global ones) wit
 | Key | Action |
 |-----|--------|
 | `<leader>jj` | Open recipe picker |
+| `<leader>jo` | Reopen last output |
 | `<leader>jr` | Re-run the last recipe |
 
 ### Commands
@@ -93,6 +95,7 @@ require("justfile").setup({
   -- Set to false to disable default keymaps
   keymaps = {
     select   = "<leader>jj",
+    reopen   = "<leader>jo",
     run_last = "<leader>jr",
   },
 })
