@@ -83,7 +83,7 @@ end
 local function open_terminal_float(cmd, recipe, fopts)
   local width = math.floor(vim.o.columns * fopts.width)
   local height = math.floor(vim.o.lines * fopts.height)
-  local buf = vim.api.nvim_create_buf(false, true)
+  local buf = vim.api.nvim_create_buf(false, false)
   vim.api.nvim_open_win(buf, true, {
     relative = fopts.relative,
     width = width,
